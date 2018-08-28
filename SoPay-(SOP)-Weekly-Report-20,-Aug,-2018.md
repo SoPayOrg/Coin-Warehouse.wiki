@@ -36,9 +36,9 @@
 ### Contact us:
 
 https://sopay.org/
-Investment Contact : Li Yiheng
-Email: h@sopay.org
-Operation Contact: Chen Xiaotian
-Email: xt.c@sopay.org
+
+Investment Contact : Li Yiheng Email: h@sopay.org
+
+Operation Contact: Chen Xiaotian Email: xt.c@sopay.org
 
 Please click the SoPay Reddit link to see more detail about the weekly report: [Reddit](https://www.reddit.com/user/SoPay_org/comments/990wkk/sopay_sop_weekly_report_20_aug_2018/)
