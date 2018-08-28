@@ -31,7 +31,7 @@
 
 3, Sopay global marketing director KM took part in the "Blockchain Wisdom, Link Future" offline roadshow in Ningbo on August 18.
 
-https://scontent-hkg3-1.xx.fbcdn.net/v/t1.0-9/q82/p720x720/39760636_1588519661259787_2968908134908690432_o.jpg?_nc_cat=0&oh=7b03f135898a81e275e667d712166c6c&oe=5BFA8E70
+![7](https://scontent-hkg3-1.xx.fbcdn.net/v/t1.0-9/q82/p720x720/39760636_1588519661259787_2968908134908690432_o.jpg?_nc_cat=0&oh=7b03f135898a81e275e667d712166c6c&oe=5BFA8E70)
 
 ### Contact us:
 
