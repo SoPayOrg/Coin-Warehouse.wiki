@@ -5,12 +5,16 @@
 ![2](https://scontent-hkg3-1.xx.fbcdn.net/v/t1.0-9/39911024_1588467614598325_5063547256917983232_n.png?_nc_cat=0&oh=13713498af8e5f53a8ec38f3ddbac1e0&oe=5BF605A2)
 
 2, Super node function establishment, mining competition development and design.
+
 3, User experience optimization: faster speed of using application, network exception handling, "my reward" interaction optimization, etc.
+
 4, Online problems repair: login expired processing optimization, Korean phone number compatibility.
+
 5, preparation of bi-weekly version release.
 
 ## Activity
 1、“Quick on the Trigger” campaigns will be launched on Wednesdays and Fridays, at 11:00 am. Please add customer service on WeChat henggemajia to enter the designated official community and participate in the event! Dear fans and friends, please take the action as fast as possible!
+
 2, Go for excellence, find a different world! The Fancy Experience Contest of SoPay APP is coming to a close tomorrow. Those who have not participated in the activity yet please scan the QR code below to participate as fast as possible!
 
 ![3](https://scontent-hkg3-1.xx.fbcdn.net/v/t1.0-9/39835035_1588482461263507_3353805056523632640_n.png?_nc_cat=0&oh=6c6ede62f57e2dd738d39c5008df399f&oe=5BFBAD65)
